@@ -1,0 +1,354 @@
+:root {
+  --primary-purple: #9E6CE5;
+  --dark-purple: #8C5CE6;
+  --light-purple: #C8A7F5;
+  --app-bg: #F7F2FF;
+  --white: #FFFFFF;
+  --card-bg: #F9F9FB;
+  --light-gray: #F1EEF7;
+  --text-dark: #2E2E2E;
+  --text-light: #8A8A8A;
+  --checkbox-purple: #B77CFF;
+}
+
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0px;
+}
+html body{
+    width: 100%;
+    background-color:#352b79;
+    height: 100%;
+    overflow: hidden;
+    overflow-y: auto;
+}
+.section1 h1{
+    color: white;
+    /* linear-gradient(135deg, #7F5AF0, #9E6CE5); */
+    margin: 20px;
+    font-size: 50px;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 3px;
+    word-spacing: 7px;
+}
+.section1 i{
+    color: aliceblue;
+    position: absolute;
+    top: 2px;
+    right: 3px;
+    margin: 20px;
+    font-size: 23px;
+}
+.section2{
+    color: whitesmoke;
+    /* background-color: rgb(69, 92, 39); */
+    height: 80%;
+    width:100%;
+    margin: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: absolute;
+}
+.section2 .todo{
+    background-color: var(--dark-purple);
+    height: 300px;
+    width: 400px;
+    margin-right: 200px;
+    border-radius:4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position: relative;
+}
+.todo h3{
+    background-color: transparent;
+    color: var(--text-dark);
+    margin-left: 10px;
+    position: relative;
+    padding-top: 2px;
+    position: absolute;
+    top:5px;
+    font-size: 25px;
+    font-weight: 900;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+.todo .ul1{
+    background-color: transparent;
+    height: 240px;
+    width: 400px;
+    position: absolute;
+    white-space: nowrap;
+    top:55px;
+    font-size: 20px;
+    font-weight: 200;;
+    margin-left: 20px;
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* flex-shrink:inherit; */
+    /* justify-content: space-around;   */
+    overflow-y: auto;
+    overflow-x: auto;
+    gap: 14px;
+}
+.todo li{
+    background-color:var(--light-purple);
+    color: black;
+    position: relative;
+    padding-left: 9px;
+    width: 340px;
+    height: 50px;
+    margin-bottom: 14px;
+    /* display:inline-block ; */
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 6px;
+       
+
+}
+.todo .fa-regular.fa-square{
+    /* position: absolute; */
+    top: 14px;
+    /* right: 140px; */
+    font-size: 22px;
+    margin-right: 114px;
+
+}
+.todo .fa-solid.fa-xmark{
+    position: absolute;
+    color: red;
+    /* right: 0px; */
+    top: 14px;
+
+}
+.todo .fa-solid.fa-check{
+    /* position: absolute; */
+    top: 16px;
+    /* right: 140px; */
+    margin-right: 118px;
+    font-size: 16px;
+    color: rgb(51, 159, 41);
+
+}
+
+.todo i{
+    position: absolute;
+    right:4px;
+    top:8px;
+    background-color: transparent;
+    font-size: 20px;
+}
+.todoadd{
+    background-color: var(--dark-purple);
+    height: 80px;
+    border-radius: 10px;
+    width: 280px;
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    position: absolute;
+    top: 310px;
+    left: 0px;
+    display: none;
+}
+.todoadd h3{
+    color: var(--text-dark);
+    position: relative;
+    margin-left: 12px;
+    top:6px;
+    background-color: transparent;
+}
+.todoaddinput{
+    font-size: 13px;
+    padding-left: 5px;
+    margin-top: 10px;
+    border:0px;
+    border-radius: 2px;
+    width: 200px;
+    margin-left: 15px;
+    height:25px;
+}
+.todoadd button{
+    width: 40px;
+    position: absolute;
+    left: 218px;
+    top:31px;
+    height:25px;
+    border-radius: 4px;
+    border: 0px;
+}
+.todoadd i{
+    position: absolute;
+    right:3px;
+    top:2px;
+}
+
+.section3{
+    background-color: var(--dark-purple);
+    color:var(--text-dark);
+    height: 100px;
+    width:200px;
+    position: absolute;
+    right: 10px;
+    top:24px;
+    display: flex;
+    flex-direction: column;
+    display: none;
+    border-radius: 5px;
+}
+.section3 h3{
+    font-size: 18px;
+    margin-top: 18px;
+    margin-left: 15px;
+}
+.section3 .fa-solid.fa-bars{
+    position: absolute;
+    right: 5px;
+    top:10px;
+}
+.section4{
+    background-color: var(--dark-purple);
+    color: var(--text-dark);
+    height: 100px;
+    width: 400px;
+    position: absolute;
+    right: 10px;
+    top:20px;
+    display: flex;
+    flex-direction: row;
+    display: none;
+    border-radius: 10px;
+}
+.section4 button{
+    width: 164px;
+    height: 20px;
+    position: absolute;
+    top: 100px;
+    left: 9px;
+}
+.section4 input{
+    border-radius: 3px;
+    margin-top: 5px;
+    text-align: center;
+    height: 20px;
+    background-color: var(--light-gray);
+}
+
+.section4 button{
+    position: absolute;
+    top: 45px;
+    left: 250px;
+    border-radius: 3px;
+    margin-top:2px;
+    width: 90px;
+    background-color: var(--light-purple);
+}
+.section4 h4{
+    margin-top: 9px;
+}
+.section4,h4, input, button{
+    margin-left: 10px;
+}
+
+.project{
+    background-color:var(--dark-purple);
+    width: 300px;
+    height: 400px;
+    /* position: absolute; */
+    /* right: 100px; */
+    border-radius: 3px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+.project ul{
+    height: 340px;
+    width: 260px;
+    list-style: none; 
+    border-radius: 5px;  
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    overflow-y: auto;
+    gap: 4px;
+    margin-left: 20px;
+}
+.project h3{
+    color: var(--text-dark);
+    margin-left: 15px;
+    margin-top: 10px;
+    margin-bottom: 6px;
+    font-size: 22px;
+    text-transform:uppercase;
+    position: static;
+}
+.project i{
+    font-size: 12px;
+}
+.project li{
+    font-size: 18px;
+    color: black;
+    background-color: var(--light-purple);
+    /* height: 20px; */
+    border-radius: 5px;
+    padding: 9px;
+    margin-left: 5px;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    position: relative;
+    /* display: flex; */
+    /* flex-direction: column; */
+    align-items: center;
+}
+.project input{
+    width: 100px;
+    height: 20px;
+    border-radius: 3px;
+
+}
+.project button{
+    border-radius: 3px;
+    background-color: var(--dark-purple);
+    font-size: 10px;
+    height: 20px;
+    width: 25px;
+}
+
+.project .fa-solid.fa-angle-down{
+    position: absolute;
+    right: 10px;
+
+}
+
+
+.project .fa-solid.fa-angle-up{
+    position: absolute;
+    right: 10px;
+
+}
+
+.project .fa-solid.fa-xmark{
+    position: absolute;
+    top: 13px;
+    right: 5px;
+}
+
+
+.project .fa-regular.fa-square{
+    margin-left: 4px;
+}
+
+
+.project .fa-solid.fa-check{
+    color: green;
+    margin-left: 4px;
+
+}
